@@ -53,7 +53,7 @@ The following visualizations demonstrate the object detection outputs generated 
 
 ### Faster R-CNN Detection
 
-![Faster R-CNN Detection](results/detection_outputs/faster_rcnn_detection.jpg)
+![Faster R-CNN Detection](results/faster_rnn_detection_output.png)
 
 ### Model Performance Comparison
 
