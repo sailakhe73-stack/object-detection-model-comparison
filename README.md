@@ -45,7 +45,7 @@ The following visualizations demonstrate the object detection outputs generated 
 
 ### YOLOv8 Detection
 
-![YOLOv8 Detection](results/detection_outputs/yolov8_detection.jpg)
+![YOLOv8 Detection](results/detection_outputs/yolov8_detection_output.png)
 
 ### SSD MobileNetV3 Detection
 
