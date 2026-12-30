@@ -59,7 +59,7 @@ The following visualizations demonstrate the object detection outputs generated 
 
 The following charts present the measured inference performance and detection evaluation results.
 
-![FPS Comparison,Inference Time Comparison,mAP@50 Comparison](results/results_graph.png)
+![mAP@50 Comparison](results/results_graph.png)
 
 
 ### Benchmark Results
