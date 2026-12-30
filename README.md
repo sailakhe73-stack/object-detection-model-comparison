@@ -49,7 +49,7 @@ The following visualizations demonstrate the object detection outputs generated 
 
 ### SSD MobileNetV3 Detection
 
-![SSD Detection](results/detection_outputs/ssd_detection.jpg)
+![SSD Detection](results/ssd_mobilenetv3_detection.png)
 
 ### Faster R-CNN Detection
 
